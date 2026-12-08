@@ -1,16 +1,16 @@
 const welcomeGate = document.querySelector('#welcome-gate');
 const welcomeOpenButton = document.querySelector('#welcome-open');
-const invitationContent = document.querySelector('#invitation-content');
+const celebrationContent = document.querySelector('#celebration-content');
 
-if (welcomeGate && welcomeOpenButton && invitationContent) {
-  document.body.classList.add('invitation-locked');
+if (welcomeGate && welcomeOpenButton && celebrationContent) {
+  document.body.classList.add('welcome-locked');
   welcomeOpenButton.focus();
 
   const openInvitation = () => {
     welcomeOpenButton.disabled = true;
     welcomeGate.classList.add('is-opening');
-    invitationContent.inert = false;
-    document.body.classList.remove('invitation-locked');
+    celebrationContent.inert = false;
+    document.body.classList.remove('welcome-locked');
 
     window.setTimeout(() => {
       welcomeGate.hidden = true;
